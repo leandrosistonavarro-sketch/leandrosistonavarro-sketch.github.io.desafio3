@@ -1,0 +1,164 @@
+@charset "UTF-8";
+
+body {
+    background-color: whitesmoke;
+}
+
+.attribution { font-size: 0.6875rem; text-align: center; }
+
+.attribution a { color: hsl(228, 45%, 44%); }
+
+h1 {
+    color: hsl(0, 0%, 100%);
+    font-family: "DM Sans", sans-serif;
+    font-size: 4rem;
+    font-weight: 500;
+}
+
+h2 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 3rem;
+    font-weight: 500;
+    line-height: 2.5rem;
+    letter-spacing: -0.15rem;
+}
+
+p {
+    font-family: "DM Sans", sans-serif; 
+    font-size: 1.4rem;
+}
+
+.p-cont-1 {
+    color: hsl(0, 0%, 100%);
+}
+
+.container-principal {
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+.cont-direita-superior {
+    display: flex;
+}
+
+.cont-meio-meio {
+    display: flex;
+}
+
+.cont-direita-baixo {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+}
+
+
+.img1 {
+    max-width: 12rem;
+}
+
+.img2 {
+    max-width: 18rem;
+    width: 200%;
+    height: auto;
+}
+
+.img3 {
+    max-width: 14rem;
+    width: 200%;
+    height: auto;
+}
+
+.img4 {
+    width: 26rem;
+}
+
+.img5 {
+    max-width: 18rem;
+}
+
+.img6 {
+    max-width: 14rem;
+}
+
+.img7 {
+    max-width: 12rem;
+}
+
+.img8 {
+    max-width: 16rem;
+}
+
+.universal {
+    border-radius: 1rem;
+    padding: 1.5rem;
+    margin: 1rem;
+}
+
+.cont-1 {
+    background-color: hsl(256, 67%, 59%);
+    max-width: 38rem;
+    height: 22rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.cont-2 {
+    background-color: hsl(0, 0%, 100%);
+    overflow: hidden;
+    max-width: 18rem;
+    max-height: 18rem;
+}
+
+.cont-3 {
+    background-color: hsl(39, 100%, 71%);
+    overflow: hidden;
+    max-width: 18rem;
+    max-height: 18rem;
+}
+
+.cont-4 {
+    background-color: hsl(254, 88%, 90%);
+    overflow: hidden;
+    width: 18rem;
+    height: 42rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.cont-5 {
+    background-color: hsl(256, 67%, 59%);
+    display: flex;
+    max-width: 38rem;
+    max-height: 18rem;
+    align-items: center;
+}
+
+.cont-6 {
+    background-color: hsl(0, 0%, 100%);
+    width: 18rem;
+    height: 18rem;
+    
+}
+
+.cont-7 {
+    background-color: hsl(31, 66%, 93%);
+    width: 18rem;
+    height: 30rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.cont-8 {
+    background-color: hsl(39, 100%, 71%);
+    width: 18rem;
+    height: 30rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
