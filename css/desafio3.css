@@ -32,9 +32,27 @@ p {
     color: hsl(0, 0%, 100%);
 }
 
+.white {
+    color: hsl(0, 0%, 100%);
+}
+
+.roxo {
+    color: hsl(256, 67%, 59%);
+    font-style: italic;
+}
+
+.dourado {
+    color: hsl(39, 100%, 71%);
+}
+
+.large {
+    font-size: 4rem;
+}
+
 .container-principal {
     display: flex;
     flex-direction: row-reverse;
+    align-items: center;
 }
 
 .cont-direita-superior {
@@ -122,7 +140,7 @@ p {
 .cont-4 {
     background-color: hsl(254, 88%, 90%);
     overflow: hidden;
-    width: 18rem;
+    max-width: 18rem;
     height: 42rem;
     display: flex;
     flex-direction: column;
@@ -139,14 +157,14 @@ p {
 
 .cont-6 {
     background-color: hsl(0, 0%, 100%);
-    width: 18rem;
+    max-width: 18rem;
     height: 18rem;
     
 }
 
 .cont-7 {
     background-color: hsl(31, 66%, 93%);
-    width: 18rem;
+    max-width: 18rem;
     height: 30rem;
     display: flex;
     flex-direction: column;
@@ -156,9 +174,112 @@ p {
 
 .cont-8 {
     background-color: hsl(39, 100%, 71%);
-    width: 18rem;
+    max-width: 18rem;
     height: 30rem;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+}
+
+@media screen and (width <=87.5rem) {
+    .container-principal {
+        flex-direction: column;
+
+    }
+
+    .cont-meio {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .cont-direita-superior {
+        flex-direction: column;
+    }
+
+    .cont-meio-meio {
+        flex-direction: column;
+    }
+
+    .cont-direita-baixo {
+        flex-direction: column;
+    }
+
+    .cont-1 {
+        max-width: 38rem;
+    }
+
+    .cont-2 {
+        max-width: 38rem;
+    }
+
+    .cont-3 {
+        max-width: 38rem;
+    }
+
+    .cont-4 {
+        max-width: 38rem;
+    }
+
+    .cont-5 {
+        flex-direction: column;
+        max-height: 28rem;
+    }
+
+    .cont-6 {
+        max-width: 38rem;
+    }
+
+    .cont-7 {
+        max-width: 38rem;
+        height: 18rem;
+    }
+
+    .cont-8 {
+        max-width: 38rem;
+        height: 22rem;
+    }
+}
+
+@media screen and (width <=36rem) {
+    h1 {
+        font-size: 3.5rem;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+
+    .cont-1 {
+        max-width: 22rem;
+    }
+
+    .cont-2 {
+        max-width: 22rem;
+    }
+
+    .cont-3 {
+        max-width: 22rem;
+    }
+
+    .cont-4 {
+        max-width: 22rem;
+    }
+
+    .cont-5 {
+        max-width: 22rem;
+    }
+
+    .cont-6 {
+        max-width: 22rem;
+    }
+
+    .cont-7 {
+        max-width: 22rem;
+        height: 18rem;
+    }
+
+    .cont-8 {
+        max-width: 22rem;
+        height: 27rem;
+    }
 }
